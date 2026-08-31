@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+video_captioning_env/
+venv/
+env/
+.venv/
+ENV/
+
+# Model Checkpoints & Large weights
+*.pth
+*.pt
+*.bin
+*.onnx
+*.safetensors
+best_model.pth
+
+# Dataset caches & storage
+FiftyOne/
+fiftyone/
+.fiftyone/
+.mxnet/
+
+# Large temporary files & logs
+*.log
+tmp/
+temp/
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
